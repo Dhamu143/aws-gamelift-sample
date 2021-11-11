@@ -3,6 +3,8 @@ import boto3
 import requests
 
 
+import utils.transport
+import utils.session
 GameServerGroupName = 'GameServerGroups'
 GameServerId = 'game-server-1'
 InstanceId = requests.get('http://169.254.169.254/latest/meta-data/instance-id').text
